@@ -40,7 +40,8 @@ test_dataset = load_test_dataset(DATASET_NAME)
 training_args = create_training_args(max_steps=MAX_STEPS,max_length=MAX_LENGTH,train_batch=TRAIN_BATCH,eval_batch=EVAL_BATCH,accum_steps=GRAD_ACUM,
                                      num_epochs=NUM_EPOCHES,logging_steps=LOGGING_STEPS,save_strategy=SAVE_STRATEGY,save_steps=SAVE_STEPS,save_total_limit=SAVE_TOTAL_LIMIT,
                                      eval_strategy=EVAL_STRATEGY,eval_steps=EVAL_STEPS,lr=LEARNIG_RATE,weight_decay=WEIGHT_DECAY,bf16=BF16,fp16=FP16,
-                                     lr_schedular_type=LR_SCHEDULAR_TYPE,warmup_steps=WARMUP_STEPS)
+                                     lr_schedular_type=LR_SCHEDULAR_TYPE,warmup_steps=WARMUP_STEPS,
+                                     gradient_checkpointing=GRADIENT_CHECKPOINTING,gradient_checkpointing_kwargs=GRADIENT_CHECKPOINTING_KWARGS)
 
 lora_config = create_lora_config(r=R,lora_alpha=LORA_ALPHA,lora_dropout=LORA_DROPOUT,target_modules=TARGET_MODULES,bias=BIAS,task_type=TASK_TYPE)
 
