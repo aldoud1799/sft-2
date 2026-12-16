@@ -47,7 +47,7 @@ LORA_ALPHA = 16
 LORA_DROPOUT = 0.1
 TARGET_MODULES= ["q_proj","k_proj","v_proj","o_proj",
                  "gate_proj","up_proj","down_proj"]
-BIAS = None
+BIAS = "none"
 TASK_TYPE = "CAUSAL_LM"
 #=====================================================
 # WEIGHTS AND BIASES CONFIG
