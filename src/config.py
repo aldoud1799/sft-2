@@ -6,7 +6,7 @@ MODEL_NAME = "HuggingFaceTB/SmolLM2-135M"
 
 DATASET_NAME = "trl-lib/Capybara"
 
-OUTPUT_DIR = "C:\Users\PC\Desktop\Training\SFT\runs\SmolLM2-135M"
+OUTPUT_DIR = "/content/drive/MyDrive/SmolLM2-135M"
 
 #=====================================================
 # TRAINING ARGS
