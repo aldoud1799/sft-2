@@ -6,7 +6,7 @@ def load_model(model_name):
     return model
 
 
-def load_tokenizer(model_name)
+def load_tokenizer(model_name):
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     if tokenizer.pad_token == None:
             tokenizer.pad_token = tokenizer.eos_token
