@@ -22,7 +22,6 @@ model.config.pad_token_id = (
 # LOAD DATASET/S SPLIT/S
 #=====================================================
 train_dataset = load_train_dataset(DATASET_NAME)
-val_dataset = load_val_dataset(DATASET_NAME)
 test_dataset = load_test_dataset(DATASET_NAME)
 
 
@@ -36,7 +35,7 @@ training_args = create_training_args(max_steps=MAX_STEPS,max_length=MAX_LENGTH,t
 
 lora_config = create_lora_config(r=R,lora_alpha=LORA_ALPHA,lora_dropout=LORA_DROPOUT,target_modules=TARGET_MODULES,bias=BIAS,task_type=TASK_TYPE)
 
-trainer = create_trainer(model=model,args=training_args,train_dataset=train_dataset,eval_dataset=val_dataset,processing_class=tokenizer,peft_config=lora_config)
+trainer = create_trainer(model=model,args=training_args,train_dataset=train_dataset,eval_dataset=test_dataset,processing_class=tokenizer,peft_config=lora_config)
 
 #=====================================================
 # CHECKPOINTING AND STARTING TRAINING
