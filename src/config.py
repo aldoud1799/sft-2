@@ -11,7 +11,7 @@ OUTPUT_DIR = "/content/drive/MyDrive/SmolLM2-135M"
 #=====================================================
 # TRAINING ARGS
 #=====================================================
-MAX_LENGTH = 1024
+MAX_LENGTH = 8192
 TRAIN_BATCH =16
 EVAL_BATCH =16
 MAX_STEPS =-1

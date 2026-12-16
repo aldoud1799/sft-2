@@ -49,7 +49,12 @@ trainer = create_trainer(model=model,args=training_args,train_dataset=train_data
 #=====================================================
 # CHECKPOINTING AND STARTING TRAINING
 #=====================================================
+# Create output directory if it doesn't exist
+os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+# Check for existing training checkpoints
 last_checkpoint = get_last_checkpoint(OUTPUT_DIR)
+
 if last_checkpoint:
     training_result = trainer.train(resume_from_checkpoint=last_checkpoint)
 else:
