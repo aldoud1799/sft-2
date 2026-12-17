@@ -47,8 +47,8 @@ GRADIENT_CHECKPOINTING_KWARGS={"use_reentrant":False}
 #=====================================================
 # LORA CONFIG
 #=====================================================
-R= 8
-LORA_ALPHA = 16
+R= 16
+LORA_ALPHA = 32
 LORA_DROPOUT = 0.1
 TARGET_MODULES= ["q_proj","k_proj","v_proj","o_proj",
                  "gate_proj","up_proj","down_proj"]
