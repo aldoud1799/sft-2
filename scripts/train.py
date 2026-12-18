@@ -61,8 +61,8 @@ if last_checkpoint:
 else:
     training_result = trainer.train()
 
-model_output_dir = os.path.join(OUTPUT_DIR,f"model-step{trainer.state_global_step}")
-trainer.save_pretrained(model_output_dir)
+model_output_dir = os.path.join(OUTPUT_DIR,f"model-step{trainer.state.global_step}")
+trainer.save_model(model_output_dir)
 print(f"Training Finished and Model is saved at {model_output_dir}")
 tokenizer.save_pretrained(model_output_dir)
 print(f"Tokenizer is saved at {model_output_dir}")
